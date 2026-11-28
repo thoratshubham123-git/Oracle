@@ -1,0 +1,44 @@
+Step 1: Configure VirtualBox Network Adapters for Node 1
+1.1 Open VirtualBox settings
+Shut down your dbwr1 virtual machine.
+Open Oracle VM VirtualBox Manager.
+Select your dbwr1 VM.
+Click Settings.
+Select Network.
+1.2 Configure Adapter 1 – Public Network
+
+
+Configure the following:
+Setting Value
+Enable Network Adapter Checked
+Attached to Host-only Adapter
+Name Your Host-only network
+Cable Connected Checked
+This adapter will be used for the RAC public network.
+
+Important: Check the Host-only network's subnet first. The host computer may already use 192.168.24.1, 
+so do not assign that IP to the VM if it is already in use.
+
+1.3 Configure Adapter 2 – Private Network
+Configure:
+Setting Value
+Enable Network Adapter Checked
+Attached to Internal Network
+Name rac-priv
+Cable Connected Checked
+This network will be used for RAC interconnect communication between Node 1 and Node 2.
+
+
+Configure Adapter 3 – Internet
+Configure:
+Setting Value
+Enable Network Adapter Checked
+Attached to NAT
+Cable Connected Checked
+This adapter will provide internet access for downloading packages and updates.
+1.5 Save the configuration
+Click OK to save the settings.
+
+Do not start Node 2 or configure shared disks yet.
+
+
