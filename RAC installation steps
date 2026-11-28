@@ -1,0 +1,16 @@
+RAC configuration plan:
+------------------------
+
+
+Configure Node 1 network
+Configure Node 1 hostname and hosts file
+Clone Node 1 to create Node 2
+Configure Node 2 hostname and network
+Verify public and private connectivity
+Create shared disks for ASM
+Configure ASM and udev/ASM disk discovery
+Install Oracle Grid Infrastructure 19c
+Verify Clusterware, OCR, voting disks and ASM
+Install Oracle Database 19c RAC
+Perform post-installation checks
+
